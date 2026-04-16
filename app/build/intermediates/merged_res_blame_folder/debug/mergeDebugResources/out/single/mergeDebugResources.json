@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.weicijia.studyenglish.app-debug-70:/drawable_ic_launcher_round.xml.flat",
+        "source": "com.weicijia.studyenglish.app-main-72:/drawable/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.weicijia.studyenglish.app-debug-70:/drawable_ic_launcher.xml.flat",
+        "source": "com.weicijia.studyenglish.app-main-72:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.weicijia.studyenglish.app-debug-70:/xml_backup_rules.xml.flat",
+        "source": "com.weicijia.studyenglish.app-main-72:/xml/backup_rules.xml"
+    }
+]

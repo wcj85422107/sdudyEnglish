@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.weicijia.studyenglish.export.DeepSeekExportFormatterTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-16T06:54:52" hostname="weicijiadeMac-mini.local" time="0.02">
+  <properties/>
+  <testcase name="buildDraftPromptIncludesRawTextAndCandidates" classname="com.weicijia.studyenglish.export.DeepSeekExportFormatterTest" time="0.02"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

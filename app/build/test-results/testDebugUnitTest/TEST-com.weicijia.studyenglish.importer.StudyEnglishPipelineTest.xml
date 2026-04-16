@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-04-16T06:54:52" hostname="weicijiadeMac-mini.local" time="0.511">
+  <properties/>
+  <testcase name="parserPairsBilingualColumnsByIndexBeforeOrder" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.006"/>
+  <testcase name="parserTreatsAcronymChineseColumnAsTranslationSide" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.002"/>
+  <testcase name="forgottenCardsComeBackSoonerThanRememberedCards" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.0"/>
+  <testcase name="syntheticPdfProducesIndependentGenericCourseCandidates" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.109"/>
+  <testcase name="existingDocxFilesProduceVocabularyCandidates" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.33"/>
+  <testcase name="parserIgnoresHeaderAndUsageNoise" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.0"/>
+  <testcase name="maritimeSamplesKeepKnownVocabulary" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.063"/>
+  <testcase name="parserHandlesChineseBeforeEnglishOnSameLine" classname="com.weicijia.studyenglish.importer.StudyEnglishPipelineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[ERROR StatusLogger Log4j2 could not find a logging implementation. Please add log4j-core to the classpath. Using SimpleLogger to log to the console...
+]]></system-err>
+</testsuite>
